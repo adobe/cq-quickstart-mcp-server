@@ -101,7 +101,7 @@
         <dependency>
             <groupId>com.adobe.aem</groupId>
             <artifactId>aem-sdk-api</artifactId>
-            <version>2026.2.24678.20260226T154829Z-260200</version>
+            <version>2026.12.30337.20261217T152825Z-261200</version>
             <scope>provided</scope>
         </dependency>
         <dependency>
